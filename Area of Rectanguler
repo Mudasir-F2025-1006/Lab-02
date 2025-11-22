@@ -1,0 +1,12 @@
+#include<iostream>
+using namespace std;
+int main() {
+    int w,l,a;
+    cout<<"Enter Width:";
+    cin>>w;
+    cout<<"Enter Length:";
+    cin>>l;
+    a=w*l;
+    cout<<"Area of Rectangular:"<<a;
+    return 0;
+}
